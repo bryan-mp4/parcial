@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink: #E91E8C;
+  --color-pink-light: #FF4DB8;
+  --color-pink-dim: #E91E8C33;
+  --color-green: #AADC32;
+  --color-green-dark: #8CBF1A;
+  --color-black: #0D0D0D;
+  --color-surface: #161616;
+  --color-surface-2: #222222;
+  --color-surface-3: #2E2E2E;
+  --color-text: #F0F0F0;
+  --color-text-muted: #999999;
+}
